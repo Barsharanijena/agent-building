@@ -1,0 +1,16 @@
+{
+  "name": "agent-building",
+  "module": "agent.js",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "groq-sdk": "^0.37.0",
+    "openai": "^6.15.0"
+  }
+}
